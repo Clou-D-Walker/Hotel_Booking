@@ -1,6 +1,6 @@
 # Hotel Booking Management System
 
-A modern, scalable hotel booking management system built with Next.js, React, Redux, MongoDB Atlas, and Redis caching.
+A modern, scalable hotel booking management system built with Next.js, React, Redux, MongoDB Atlas, and Redis caching
 
 ## 🚀 Features
 
